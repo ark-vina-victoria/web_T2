@@ -1,0 +1,102 @@
+﻿/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: Gu Bajin
+   Date:   2025/9/29
+   
+   Filename: lake_styles.css
+
+*/
+
+/* Import custom fonts */
+@font-face {
+    font-family: DobkinPlain; 
+    src: url("DobkinPlain.ttf"); 
+}
+@font-face{
+    font-family: cac_champagne;
+    src:url("cac_champagne.ttf") 
+}
+
+/* Body styles  */
+body{
+    background-color: rgb(186, 188, 96);
+}
+
+/* Header styles  */
+header {
+    color: white; 
+    background-color: rgb(139, 84, 152); 
+}
+header > nav a{
+    color:rgb(191, 165, 156); 
+    text-decoration: none; 
+}
+
+/* Left column styles  */
+body > div > section#leftcol{
+    color: white; 
+    background-color: black; 
+}
+body > div > section#leftcol p{
+    padding-left: 20px; 
+}
+
+/* Heading 1 styles  */
+body > div > section#leftcol > h1 {
+    font-family: cac_champagne; 
+    font-size: 40px; 
+}
+
+/* Left column aside styles */
+body > div >section#leftcol > aside{
+    background-color: rgb(221, 157, 139);
+}
+body > div >section#leftcol > aside a{
+    color: pink;
+}
+body > div >section#leftcol > aside + aside{
+    padding-left: 10px; 
+    background-color: rgb(209, 195, 123);
+}
+body > div >section#leftcol aside > h2{
+    text-align: center;
+}
+
+/* Right column styles */
+body > div >section#rightcol {
+    padding-left: 20px; 
+    background-color: rgb(94, 1, 118); 
+}
+body > div >section#rightcol h2{
+    font-family: DobkinPlain; 
+    font-size: 30px; 
+    color: white;
+}
+
+/* Right column list styles  */
+body > div >section#rightcol ul{
+    list-style-type: none; 
+}
+body > div >section#rightcol ul a{
+    color: rgba(253, 223, 184, 0.525); 
+    text-decoration: none; 
+}
+
+/* Blockquote styles */
+blockquote {
+    color: rgb(255, 192, 250); 
+    padding: 20px;
+}
+blockquote em{
+    font-size: 20px;
+}
+
+/* Footer styles */
+footer {
+    color: white; 
+	background-color: rgb(55, 55, 54); 
+}
